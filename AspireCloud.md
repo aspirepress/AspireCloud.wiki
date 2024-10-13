@@ -1,4 +1,4 @@
-# Team Information - AspireCloud 
+# Team Information
 
 ## Leadership
 
