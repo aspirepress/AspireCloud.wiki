@@ -2,7 +2,7 @@
 
 ## Leadership
 
-This team is led by @sarah-savage.
+This team is led by [Sarah Savage](github.com/sarah-savage).
 
 ## Purpose
 
