@@ -24,7 +24,7 @@ aspiresync meta:import:plugins --verbose
 
 ### Back in AspireCloud
 
-After you've run the metadata downloads and imports in AspireSync
+After you've run the metadata downloads and imports in AspireSync, go back to your AspireCloud checkout and run:
 
 ```
 make sh-webapp
